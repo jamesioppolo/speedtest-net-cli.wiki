@@ -2,7 +2,7 @@ Welcome to the speedtest-net-cli wiki!
 
 Vision: Provide a website to allow members of the general public to download a single installation EXE and store speedtest results taken at 5min intervals to cloud NoSQL DB via .NET port of speedtest-cli. Allow users to graph speedtest reports using HighCharts for the purposes of helping users choose the right ISP for them
 
-Motivation: I took up residence in a location providing 100Mbps Fibre to the Home, but my ISP (Telstra) would only allow me to download 0.2Mbps, 500x slower than my plan.
+Motivation: I took up residence in a location providing 100Mbps Fibre to the Home, but my ISP (Telstra) would only allow me to download 0.2Mbps during peak periods of local network congestion, 500x slower than my plan.
 
 http://www.dailytelegraph.com.au/technology/accc-asked-to-investigate-telstra-and-optus-over-nbn-speed-claims-they-know-cant-be-achieved/news-story/62204a10fe9b08dfe4a5c03404f67dc2
 
